@@ -1,5 +1,4 @@
 import { Component } from '@angular/core';
-import { urlValidator } from './validators/url-validator';
 
 @Component({
   selector: 'app-root',
@@ -24,15 +23,12 @@ export class AppComponent {
   }
 
   onSelectionChange(event: any) {
-    // const selectedValue = event.target.value;
-    // this.selectedMethod = this.methods[selectedValue];
     console.log('Selected Method:', this.selectedMethod);
   }
 
   onLinkChange(event: any) {
     this.link = event.target.value;
     console.log('Link changed to:', this.link);
-
   }
 }
 
