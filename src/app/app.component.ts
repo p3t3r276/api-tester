@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { HTTP_METHODS } from 'src/constants/HTTP_METHODS';
 
 @Component({
   selector: 'app-root',
@@ -31,12 +32,3 @@ export class AppComponent {
     console.log('Link changed to:', this.link);
   }
 }
-
-const HTTP_METHODS: { [key: number]: string } = {
-  1: 'GET',
-  2: 'POST',
-  3: 'PUT',
-  4: 'DELETE',
-  5: 'PATCH',
-  6: 'OPTIONS'
-};

@@ -1,0 +1,14 @@
+<h1>New Style</h1>
+
+<select [(ngModel)]="selectedMethod" (change)="onSelectionChange($event)">
+  <option *ngFor="let option of options" [value]="option.value">{{ option.label }}</option>
+</select>
+
+<input type="text" name="url" #url="ngModel" [(ngModel)]="link" (change)="onLinkChange($event)" urlValidate />
+<div *ngIf="url.invalid && (url.dirty || url.touched)"
+  class="alert alert-danger">
+  <div *ngIf="url.errors?.['invalidUrl']">
+    Invalid URL format.
+  </div>
+</div>
+{{ url.errors| json }}
